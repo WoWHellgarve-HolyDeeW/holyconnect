@@ -4,6 +4,8 @@
 
 Liga o teu Raspberry Pi Zero W com Pi-Star a um PC ou portatil Windows 10/11 por cabo USB. Sem Wi-Fi necessario.
 
+[**Descarregar o HolyConnect**](https://github.com/WoWHellgarve-HolyDeeW/holyconnect/releases/latest)
+
 ---
 
 ## O Problema

@@ -25,7 +25,7 @@
 set +e  # Don't abort on non-critical errors
 export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 
-HOLYCONNECT_VERSION="1.0.5"
+HOLYCONNECT_VERSION="1.0.6"
 GADGET_SCRIPT="/usr/local/bin/usb-gadget.sh"
 GADGET_SERVICE="/etc/systemd/system/usb-gadget.service"
 STATUS_SCRIPT="/usr/local/bin/holyconnect-standalone-status.sh"
